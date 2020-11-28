@@ -60,7 +60,7 @@ Second Color: 300100000 H is 300 (purple), S is 100, V is 000 (fully black)
 
 This hair type makes a smooth change from one hair type to another over the length of the hair.
 
-![Gradient Hair](https://github.com/lordseanington/HyperlineWiki/blob/master/images/gradientHair2.jpg)
+![Gradient Hair](https://github.com/lordseanington/HyperlineWiki/blob/main/images/gradientHair2.jpg)
 
 # Solid #
 
@@ -70,4 +70,4 @@ This hair type make the entire length of the hair a single color.
 
 This hair type makes the length of the hair swap through a pattern along the length of the hair. Pattern Count is the number of colors to use for the patterns.
 For example, here is a 4 color pattern using black, white, black, white as the colors.
-![Pattern Hair](https://github.com/lordseanington/HyperlineWiki/blob/master/images/patternHair.jpg)
+![Pattern Hair](https://github.com/lordseanington/HyperlineWiki/blob/main/images/patternHair.jpg)
