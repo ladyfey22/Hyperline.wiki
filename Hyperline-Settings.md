@@ -58,7 +58,8 @@ Second Color: 300100000 H is 300 (purple), S is 100, V is 000 (fully black)
 
 # Gradient #
 
-This hair type makes a smooth change from one hair type to another over the length of the hair.
+This hair type makes a smooth change from one hair type to another over the length of the hair. There are two modes, the default and the RGB mode.
+The default makes it's way around the color wheel to get to the target color, while the RGB mode will go directly from one to the other. This can be changed in using the RGB Gradient option in the gradient menu.
 
 ![Gradient Hair](https://github.com/lordseanington/HyperlineWiki/blob/main/images/gradientHair2.jpg)
 
