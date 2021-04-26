@@ -8,8 +8,7 @@ Whether or not the mod is enabled. Disables all mod functionality if set to fals
 
 * __Allow Map Hair__ (on/off)
 
-A currently non-functional feature. In the last update, this would allow maps to change your hair settings (for that map alone).
-It will be functional again in a future update.
+Allows maps to change the player's hair settings (temporarily).
 
 * __Maddy Crown Support__ (on/off)
 
