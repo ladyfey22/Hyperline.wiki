@@ -69,6 +69,9 @@ This hair type make the entire length of the hair a single color.
 
 # Pattern #
 
-This hair type makes the length of the hair swap through a pattern along the length of the hair. Pattern Count is the number of colors to use for the patterns.
+This hair type makes the colors along the length of the hair swap through a pattern. Pattern Count is the number of colors to use for the patterns.
 For example, here is a 4 color pattern using black, white, black, white as the colors.
 ![Pattern Hair](https://github.com/lordseanington/HyperlineWiki/blob/main/images/patternHair.jpg)
+
+# Rainbow #
+This hair type changes the hue of the hair along it's length, similar to that of the gradient. The difference, however, is that instead of slowly transitioning back (like the gradient) it makes a smooth transition across the entire color spectrum. It makes a repeating rainbow pattern.
