@@ -15,6 +15,10 @@ Allows maps to change the player's hair settings (temporarily).
 If MaddyCrown is installed, it will change the color of the crown to try and match the hair color of the top of Madeline's head. It is recommended to use a modified crown texture for this (TODO: Create page to explain this).
 It is recommended to have this off if MaddyCrown is not installed, but it shouldn't break anything if left on.
 
+* __Do Dash Flash__ (on/off)
+
+When enabled, causes there to be a brief flash of white while dashing/regaining dashes, similar to that of the base game. When disabled, colors will go directly to the next one when transitioning instead of the brief white flash. Can make hair transitions look smoother between very different colors after dashing/regaining dashes.
+
 * __Speed__
 
 In hair types that change over the length (like pattern or gradient), this will make it so the colors move down the length of the hair. Does nothing to solid color hair.
