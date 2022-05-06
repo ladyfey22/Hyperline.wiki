@@ -1,5 +1,7 @@
 Custom textures are added by adding them to the folder mods/Hyperline/Graphics/Atlases/Gameplay/Hyperline. They allow you to apply custom textures to your hair (and even have it dependent on your dash count). It is recommended to make these textures by using modified assets from the base game or at the very least using them as a reference. Please note, if you update Hyperline using Everest and are using custom textures, they will not be auto copied between zips. Please keep a backup of any textures you use. 
 
+You can also add textures permanently by just adding them from another mod, so put it in the folder (creating if necessary) Mods/MyModName/Graphics/Atlases/Gameplay/Hyperline. If you want to ensure that textures aren't erased by everest when updating the mod, you can just create this path in your mods and drop the textures in.
+
 For an asset dump check the Useful Links section of the Everest wiki:
 
 [Useful Links](https://github.com/EverestAPI/Resources/wiki/Useful-links)
